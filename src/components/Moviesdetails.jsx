@@ -4,7 +4,7 @@ import { FaArrowLeft } from "react-icons/fa";
 import Loader from './Loader';
 import Usekey from './Usekey';
 
-const Moviesdetails = ({ selectedId, onCloseMovie,onAddWatched,watched}) => {
+const Moviesdetails = ({ selectedId, onCloseMovie,onAddWatched,watched=[]}) => {
   const [movie, setMovie] = useState({});
   const [isLoading ,setisLoading]=useState(false)
   const [userRating,setuserRating]=useState("")

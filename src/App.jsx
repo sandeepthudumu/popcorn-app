@@ -74,10 +74,10 @@ const [selectedId,setSelectedId]=useState(null)
 
 
 // this the better way to store the data in localstorage 
- const [watched, setWatched] = useState(()=>{
-  const storagedata=localStorage.getItem("watched")
-  return JSON.parse(storagedata)
- });
+ const [watched, setWatched] = useState(() => {
+  const storagedata = localStorage.getItem("watched");
+  return storagedata ? JSON.parse(storagedata) : [];
+});
 
 
 
